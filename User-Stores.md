@@ -6,14 +6,16 @@ As a Project Manager, I want to see a completed Readme file so that I can unders
 **Acceptance Criteria**
 - Readme located at the root of your project has been updated with info from the wiki.  
 
-
-
-
+<br>
+<br>
+<br>
 ***Replace default favicon File***
+<br>
 **User Story**
+<br>
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 **Acceptance Criteria**
-- [ ] Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
+- Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
 
 
 
