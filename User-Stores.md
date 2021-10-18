@@ -133,4 +133,15 @@ As a User, I would like to see at least basic styling on the signup and login fo
 <br>
 As a User, I would like to be able to add a new Song, once I am logged in, with a title that I set through an appropriately styled form 
 **Acceptance Criteria**
-- Once logged in, user can access upload page in the form of a button on the nav bar that allows them to successfully upload set a title to the song they've picked 
+- Once logged in, user can access upload page in the form of a button on the nav bar that allows them to successfully upload an audio track (AWS or URL to be determined) with a title the User set.
+
+<br>
+
+## User Story 12
+***Adding a New Song***
+<br>
+**User Story**
+<br>
+As a Developer, I want to validate the Upload form being submitted so my users are prevented from uploading a song without a proper title
+**Acceptance Criteria**
+- If the title is left blank, song upload fails. 
