@@ -1,1 +1,1 @@
-DB Schema will come in here.
+DB Schema will go in here.
