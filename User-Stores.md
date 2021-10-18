@@ -16,21 +16,25 @@ As a Project Manager, I want to see an updated favicon so that I can easily iden
 **Acceptance Criteria**
 - Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
 
-
+<br>
 
 ***Deploy for the first time***
+<br>
 **User Story**
+<br>
 As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
 **Acceptance Criteria**
-- [ ] The cloned starter app has been deployed to Heroku.
+- The cloned starter app has been deployed to Heroku.
 
-
+<br>
 
 ***Create About Links on the Home Page***
+<br>
 **User Story**
+<br>
 As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
 **Acceptance Criteria**
-- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
+- Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
 
 
 
