@@ -4,7 +4,7 @@
 <br>
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
 **Acceptance Criteria**
-- [ ] Readme located at the root of your project has been updated with info from the wiki.  
+- Readme located at the root of your project has been updated with info from the wiki.  
 
 
 
