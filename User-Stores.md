@@ -14,7 +14,7 @@ As a Project Manager, I want to see a completed Readme file so that I can unders
 <br>
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 **Acceptance Criteria**
-- Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
+- Favicon has been updated from the default icon provided by the project starter.
 
 <br>
 
@@ -79,38 +79,38 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 - (Sign Up) If the username/email already exists, the signup form fails
 - (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
 
-
-
-
-
-
-
-
+<br>
 
 ***Logout Functionality Complete***
+<br>
 **User Story**
+<br>
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
 **Acceptance Criteria**
-- [ ] A link/button appears in the navigation for Log Out (only when logged in)
-- [ ] When clicking this button/link the session ends and the user is logged out. 
-- [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
-- [ ] The logged out user can log in with a separate account without issue. 
+- A link/button appears in the navigation for Log Out (only when logged in)
+- When clicking this button/link the session ends and the user is logged out. 
+- When refreshing the page or traveling to other pages the user does not appear to be logged in 
+- The logged out user can log in with a separate account without issue. 
 
-
+<br>
 
 ***Demo Login Functionality Complete***
+<br>
 **User Story**
+<br>
 As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
 **Acceptance Criteria**
-- [ ] A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
-- [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
-- [ ] The user is redirected as if they successfully completed the Log In form.
+- A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
+- When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
+- The user is redirected as if they successfully completed the Log In form.
 
-
+<br>
 
 ***Auth Styling Complete***
+<br>
 **User Story**
+<br>
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 **Acceptance Criteria**
-- [ ] Sign up and Login forms have been styled appropriately. 
+- Sign up and Login forms have been styled appropriately. 
