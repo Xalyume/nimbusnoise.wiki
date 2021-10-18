@@ -1,3 +1,4 @@
+## User Story 1
 ***Replace default README File***
 <br>
 **User Story**
@@ -8,6 +9,7 @@ As a Project Manager, I want to see a completed Readme file so that I can unders
 
 <br>
 
+## User Story 2
 ***Replace default favicon File***
 <br>
 **User Story**
@@ -18,6 +20,7 @@ As a Project Manager, I want to see an updated favicon so that I can easily iden
 
 <br>
 
+## User Story 3
 ***Deploy for the first time***
 <br>
 **User Story**
@@ -28,6 +31,7 @@ As a Developer, I want to deploy my starter app to Heroku so that I can make sur
 
 <br>
 
+## User Story 4
 ***Create About Links on the Home Page***
 <br>
 **User Story**
@@ -38,6 +42,7 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 
 <br>
 
+## User Story 5
 ***Sign Up Functionality***
 <br>
 **User Story**
@@ -53,6 +58,7 @@ As a User, I want to create an account so I can use the website.
 
 <br>
 
+## User Story 6
 ***Login Functionality***
 <br>
 **User Story**
@@ -68,6 +74,7 @@ As a User, I want to login with my previously created account so I can use the w
 
 <br>
 
+## User Story 7
 ***Error handling Complete***
 <br>
 **User Story**
@@ -81,6 +88,7 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 
 <br>
 
+## User Story 8
 ***Logout Functionality Complete***
 <br>
 **User Story**
@@ -94,6 +102,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 <br>
 
+## User Story 9
 ***Demo Login Functionality Complete***
 <br>
 **User Story**
@@ -106,11 +115,22 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 
 <br>
 
+## User Story 10
 ***Auth Styling Complete***
 <br>
 **User Story**
 <br>
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
-**NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 **Acceptance Criteria**
 - Sign up and Login forms have been styled appropriately. 
+
+<br>
+
+## User Story 11
+***Adding a New Song***
+<br>
+**User Story**
+<br>
+As a User, I would like to be able to add a new Song, once I am logged in, with a title that I set through an appropriately styled form 
+**Acceptance Criteria**
+- Once logged in, user can access upload page in the form of a button on the nav bar that allows them to successfully upload set a title to the song they've picked 
