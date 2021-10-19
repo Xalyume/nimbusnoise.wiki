@@ -136,8 +136,18 @@ As a User, I would like to be able to add a new Song, once I am logged in, with 
 - Once logged in, user can access upload page in the form of a button on the nav bar that allows them to successfully upload an audio track (AWS or URL to be determined) with a title the User set.
 
 <br>
-
 ## User Story 12
+***Create an Album***
+<br>
+**User Story**
+<br>
+As a logged in User, I would like to be able to create an album that I can upload songs to
+**Acceptance Criteria**
+- Once logged in, the user should be able to navigate to a button on the top and create and album with a set album image (URL with the possibility of updating to AWS later)
+
+<br>
+
+## User Story 13
 ***Adding a New Song***
 <br>
 **User Story**
@@ -148,7 +158,7 @@ As a Developer, I want to validate the Upload form being submitted so my users a
 
 <br>
 
-## User Story 13
+## User Story 14
 ***Editing or Deleting an Uploaded Song***
 <br>
 **User Story**
@@ -159,7 +169,7 @@ As a logged in User, I would like to be able to navigate to the a song I have up
 
 <br>
 
-## User Story 14
+## User Story 15
 ***Adding a Comment***
 <br>
 **User Story**
@@ -170,7 +180,7 @@ As a logged in User, I would like to be able add a comment to any of the songs t
 
 <br>
 
-## User Story 15
+## User Story 16
 ***Editing or Deleting a Comment***
 <br>
 **User Story**
