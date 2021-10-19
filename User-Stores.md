@@ -145,3 +145,36 @@ As a User, I would like to be able to add a new Song, once I am logged in, with 
 As a Developer, I want to validate the Upload form being submitted so my users are prevented from uploading a song without a proper title
 **Acceptance Criteria**
 - If the title is left blank, song upload fails. 
+
+<br>
+
+## User Story 13
+***Editing or Deleting an Uploaded Song***
+<br>
+**User Story**
+<br>
+As a logged in User, I would like to be able to navigate to the a song I have uploaded and edit the title or delete the song
+**Acceptance Criteria**
+- User should be able to navigate to their respective song and be able to edit the title of the song via the edit button or delete the entire song via the delete button.
+
+<br>
+
+## User Story 14
+***Adding a Comment***
+<br>
+**User Story**
+<br>
+As a logged in User, I would like to be able add a comment to any of the songs that are viewable on the website
+**Acceptance Criteria**
+- Once logged in, the user should be able to navigate to any specific song and add a comment
+
+<br>
+
+## User Story 15
+***Editing or Deleting a Comment***
+<br>
+**User Story**
+<br>
+As a logged in User, I would like to be able to edit or delete any of the comments 
+**Acceptance Criteria**
+- Once logged in, the user should be able to navigate to any specific song and edit or delete any comments they have made on that song.
