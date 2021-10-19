@@ -1,1 +1,1 @@
-DB Schema will go in here.
+![NimbusNoise schema](https://cdn.discordapp.com/attachments/869716071588958248/899864430316232745/nimbusnoise.png)
